@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+  <title>Circo Digital — A Vida Continua</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="game" aria-label="Mapa do Circo Digital"></canvas>
+
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">C</span><div><b>CIRCO DIGITAL</b><small id="location">Praça Central</small></div></div>
+      <div class="top-actions">
+        <button id="soundBtn" class="icon-btn" aria-label="Som">🔊</button>
+        <button id="menuBtn" class="icon-btn" aria-label="Menu">☰</button>
+      </div>
+    </header>
+
+    <aside id="questCard" class="quest-card">
+      <div class="quest-kicker"><span>AVENTURA</span><span id="questCount">1/3</span></div>
+      <h2 id="questTitle">Uma luz no auditório</h2>
+      <p id="questText">Procure Caine e descubra o que ele preparou.</p>
+    </aside>
+
+    <div id="interactPrompt" class="interact-prompt"><span class="key">E</span><span id="promptText">Conversar</span></div>
+
+    <section id="dialogue" class="dialogue hidden" role="dialog" aria-live="polite">
+      <div class="dialogue-top">
+        <div class="portrait" id="portrait"></div>
+        <div><small id="speakerRole">ANFITRIÃO</small><h2 id="speakerName">Caine</h2></div>
+        <button id="closeDialogue" class="close-btn">×</button>
+      </div>
+      <p id="dialogueText"></p>
+      <div id="choices" class="choices"></div>
+    </section>
+
+    <aside id="sideMenu" class="side-menu">
+      <div class="menu-head"><div><small>PAINEL</small><h2 id="playerName">Meu avatar</h2></div><button id="closeMenu" class="close-btn">×</button></div>
+      <nav class="menu-tabs"><button class="active" data-tab="status">Status</button><button data-tab="memories">Memórias</button><button data-tab="people">Vínculos</button></nav>
+      <div id="menuContent" class="menu-content"></div>
+    </aside>
+
+    <div id="joystick" class="joystick"><div id="stick" class="stick"></div></div>
+    <button id="interactBtn" class="interact-btn"><span>✦</span><small>INTERAGIR</small></button>
+
+    <div id="toast" class="toast"></div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
